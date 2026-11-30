@@ -722,6 +722,21 @@ function showToast(message) {
    12. Articles & Culinary Journal Engine
    ========================================================================== */
 const articlesData = {
+  'article-32': {
+    id: 'article-32',
+    category: 'pizza',
+    categoryBadge: '🍕 Dough Chemistry',
+    tabTitle: '🌾 72h Bigatella',
+    readTime: '⏱️ 5 min read',
+    date: 'Nov 30, 2026',
+    title: "72-Hour Sourdough Bigatella: Unlocking The Ultimate Airy Cornicione (2026 Edition)",
+    author: "Agha Culinary Team",
+    authorRole: "Night Shift Innovation Crew",
+    authorAvatar: 'assets/images/avatar_1.jpg',
+    image: 'assets/images/pizza_special.jpg',
+    likes: 171,
+    storyHtml: `<p>Most commercial pizzas rely on fast direct doughs that inflate quickly but leave your stomach heavy. By building a stiff 50% hydration pre-ferment known as a biga, we allow yeast to feed in a low-moisture environment, producing complex lactic and acetic acid profiles.</p><h4>1. Volcanic Gas Traps in Stone Ovens</h4><p>When dough fermented for 72 hours hits our 900°F stone hearth, the trapped micro-bubbles of gas expand instantly. The gluten network, softened by natural enzymes over three days, stretches without tearing, forming huge airy pockets and delicate charred leopard spots.</p><div class="reader-quote-box">"True pizza should feel as light as air. If you feel weighed down after eating, the dough was rushed."</div><p>Every bite crackles crisply on the tooth before melting away, leaving behind a subtle wheaty aroma and pleasant natural sweetness.</p><div class="reader-takeaways-box"><div class="reader-takeaways-title">🔥 Pitmaster Takeaways</div><ul class="reader-takeaways-list"><li>Italian Tipo 00 flour fermented with a heritage sourdough biga starter.</li><li>Cold conditioned at 4°C for 72 hours for complete carbohydrate breakdown.</li><li>Baked for 90 seconds on cordierite stones at 900°F.</li></ul></div>`
+  },
   'article-31': {
     id: 'article-31',
     category: 'culture',
